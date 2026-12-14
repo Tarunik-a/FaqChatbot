@@ -118,12 +118,4 @@ The application will open in your browser.
 - Add an administrator dashboard.
 - Deploy the chatbot online.
 
-## 👩‍💻 Author
 
-**Tarunika A**
-
-GitHub: [Tarunik-a](https://github.com/Tarunik-a)
-
----
-
-⭐ If you find this project useful, consider giving the repository a star!
